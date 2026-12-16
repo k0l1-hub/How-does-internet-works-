@@ -17,51 +17,44 @@
         <p>The internet is in summary connection between one or more computers, basically a connection to a big hive</p>
     </section>
     
-    <br>
-
     <section id="ARPANET">
-        <h1>ARPANET</h1>
-
+        <h2>ARPANET</h2>
         <p>In the 1960s, the U.S. Department of Defense's ARPA (now DARPA) wanted a good way to share data across the country without a single central target and directed by Robert Taylor and managed by Lawrence Roberts in 1969</p>
-        
-        <br>
 
         <p>In october 29 of 1969 The first message went between UCLA and Stanford Research Institute. Operators tried to type "LOGIN" but the system crashed after the first 2 letters saying just "LO".</p>
     </section>
 
-    <br>
-
     <section id="WifiWork">
-        <h1>How does Wifi or wireless connection works?</h1>
-
+        <h2>How does Wifi or wireless connection works?</h2>
         <p>First we need to start with the basics, as I said before, the internet is the connection between devices, however, most of us use wireless internet that we call "Wi-Fi".</p>
 
-        <br>
-
         <p>Wi-Fi uses radio waves to share data in binary with 1s and 0s (which we can represent almost anything imaginable) between devices without cables or physical connection which is absurdely unbelievable</p>
-
-        <br>
     </section>
 
     <section id="IPandTCP">
-
-        <h1>Public IP</h1>
+        <h2>Public IP</h2>
         <p>When you first start your router, it gets and identifier in the web which we call "public ip address" which basically is like the name that every website or devices has to know from where you are communicating and it is given by your ISP/Internet provider (Verizon, AT&T, Movistar, etc)</p>
+        
+        <p>You get a identifier which is X.X.X.X where each X can be a number between 0 and 255, but if we do basic math</p>
 
-        <br>
+        <img src="IpEquation.png" alt="256^4 = 4,294,967,296">
 
-        <h1>Private IP</h1>
-        <p>However, why would you install a new router for each of your devices when you can just use one? So we have our "private ip address" which allows our router to idetify each device.</p>
+        <p>But 4,294,967,296 is half of the humanity and Im pretty sure that you have more than one device that uses internet, this is because when they started making the system, they didnt believe that the whole humanity will use it, it wwas literally a super secret project made by the departament of defense of the US, so today our internet providers just give us a temporal ip address (sometimes you can pick an static one but thats not the case for almost everyone). They tried to fix the problem using ipv6 (we are now using ipv4) but we are in 2027 and no one uses it</p>
+
+        <h2>Private IP and NAT</h2>
+        <p>However, why would you install a new router for each of your devices when you can just use one? So we have NAT! Network Address Translation is a system where we can use several devices in the same network using "private ip address" which allows our router to idetify each device and use the same router for internet</p>
     
-        <br>
+        <h2>LAN (Local Area Network)</h2>
+        <p>Also, with this system we can talk between devices very fast with something we call LAN (LOCAL AREA NETWORK) Comunication of devices in the same network</p>
 
-        <h1>LAN (Local Area Network)</h1>
-        <p>Also, with this inside-comunication we can talk between devices very fast with something we call LAN (LOCAL AREA NETWORK or comunication of devices in the same area)</p>
-
-        <br>
-
-        <h1>Ports</h1>
-        <p>But, when you start using your internet, everything goes togheter and unorganized, so we hace PORTS! basically like specific doors for data, like a port to 22 (SSH), 80 (HTTP), 443 (HTTPS) or 25565 for a minecraft java server!</p>
+        <h2>Ports</h2>
+        <p>But, when you start using your internet, everything goes togheter, unorganized and unefficient, so we hace PORTS! basically like specific doors for data, like a port to 22 (SSH), 80 (HTTP), 443 (HTTPS) or 25565 for a minecraft java server!</p>
+    
+        <h2>Domains DNS</h2>
+        <p>But when you try to connect to a device, you forget the ip address or they restart their router and now you cannot connect, so we made DNS or domains which are basically names for IPs! for example, google, but we want to categorize which type of web is each ip, and we use a domain extension, for example .edu for education, .gov for the goverment, or countries like .mx for Mexico</p>
+    
+        <h2>Network packet</h2>
+        <p>Now you are all set, you can connect to another computer like a camera or a server, but... When you try to send a message, nothing is sended, why? Well, lets say that you have a pipeline, and you throw a rock inside of it, well, nothing is going to be sended because is too much, so you destroy the rock in small pieces, and you send everyhting, well packages are almost the same (well, figuratively) instead of sending a 206 gb file, you divide it into small pieces</p>
     </section>
 
 </body>
