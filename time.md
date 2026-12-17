@@ -17,3 +17,9 @@ Now I finished the first draft, I need to fix my ortographic errors but its a go
 I need to check more but I will end for today,
 
 ### 1h 17m
+
+## 0.0.3
+
+For now I need to fix more ortographic errors
+
+### 1h 29m

@@ -12,7 +12,7 @@
     </header>
 
     <section id="introduction">
-        <p>You probably use internet everyday (you are seeing this because of the internet) but have you ever asked how the heck that thing that we use everyday works? Well, today you will discovere how it was created, how it works, and more!</p>
+        <p>You probably use internet every day (you are seeing this because of the internet) but have you ever asked how the heck that thing that we use everyday works? Well, today you will discover how it was created, how it works, and more!</p>
 
         <p>The internet is in summary connection between one or more computers, basically a connection to a big hive</p>
     </section>
@@ -21,19 +21,21 @@
         <h2>ARPANET</h2>
         <p>In the 1960s, the U.S. Department of Defense's ARPA (now DARPA) wanted a good way to share data across the country without a single central target and directed by Robert Taylor and managed by Lawrence Roberts in 1969</p>
 
-        <p>In october 29 of 1969 The first message went between UCLA and Stanford Research Institute. Operators tried to type "LOGIN" but the system crashed after the first 2 letters saying just "LO".</p>
+        <p>In October 29 of 1969 The first message went between UCLA and Stanford Research Institute. Operators tried to type "LOGIN" but the system crashed after the first 2 letters saying just "LO".</p>
     </section>
 
     <section id="WifiWork">
         <h2>How does Wifi or wireless connection works?</h2>
         <p>First we need to start with the basics, as I said before, the internet is the connection between devices, however, most of us use wireless internet that we call "Wi-Fi".</p>
 
-        <p>Wi-Fi uses radio waves to share data in binary with 1s and 0s (which we can represent almost anything imaginable) between devices without cables or physical connection which is absurdely unbelievable</p>
+        <p>Wi-Fi uses radio waves to share data in binary with 1s and 0s (which we can represent almost anything imaginable) between devices without cables or physical connection which is absurdly unbelievable</p>
 
-        <p>Your router gives internet to your home by the data received by the modern from your ISPline (Your internets provider line)</p>
+        <p>Your router gives internet to your home by the data received by the modem from your ISP line (Your internet provider line)</p>
+    
+        <p>It can use software that we call "firewall" which is like a wall of fire that blocks any undesirable page.</p>
     </section>
 
-    <section id="IPandTCP">
+    <section id="PublicIP">
         <h2>Public IP</h2>
         <p>When you first start your router of internet, it gets an identifier which we call "public ip address" which basically is like the name that all devices have to know from where you are communicating and it is given by your ISP/Internet provider (Verizon, AT&T, Movistar, etc)</p>
 
@@ -41,28 +43,77 @@
 
         <img src="IpEquation.png" alt="256^4 = 4,294,967,296">
 
-        <p>But 4,294,967,296 is half of the humanity and Im pretty sure that you have more than one device that uses internet, this is because when they started making the system, they didnt believe that the whole humanity will use it, it wwas literally a super secret project made by the departament of defense of the US, so today our internet providers just give us a temporal ip address (sometimes you can pick an static one but thats not the case for almost everyone). They tried to fix the problem using ipv6 (we are now using ipv4) but we are in 2027 and no one uses it</p>
-
+        <p>But 4,294,967,296 is half of the humanity and Im pretty sure that you have more than one device that uses internet, this is because when they started making the system, they didn't believe that the whole humanity will use it, it was literally a super secret project made by the department of defense of the US, so today our internet providers just give us a temporal ip address (sometimes you can pick an static one but thats not the case for almost everyone). They tried to fix the problem using ipv6 (we are now using ipv4)</p>
+    </section>
+    
+    <section id="PrivateIP">
         <h2>Private IP and NAT</h2>
-        <p>However, why would you install a new router for each of your devices when you can just use one? So we have NAT! Network Address Translation is a system where we can use several devices in the same network using "private ip address" which allows our router to idetify each device and use the same router for internet</p>
+        <p>However, why would you install a new router for each of your devices when you can just use one? So we have NAT! Network Address Translation is a system where we can use several devices in the same network using "private ip address" which allows our router to identify each device and use the same router for internet</p>
+        <p>Also you can see these devices from your computer with the amazing open source program Nmap!</p>
+        <a href="https://nmap.org/">Direct link to the nmap page</a>
+    </section>
 
+    <section id="LAN">
         <h2>LAN (Local Area Network)</h2>
-        <p>Also, with this system we can talk between devices very fast with something we call LAN (LOCAL AREA NETWORK) Comunication of devices in the same network</p>
+        <p>Also, with this system we can talk between devices very fast with something we call LAN (LOCAL AREA NETWORK) Communication of devices in the same network</p>
+    </section>
 
+    <section id="Ports">
         <h2>Ports</h2>
-        <p>But, when you start using your internet, everything goes togheter, unorganized and unefficient, so we hace PORTS! basically like specific doors for apps, like a port to 22 (SSH), 80 (HTTP), 443 (HTTPS) or 25565 for a minecraft java server!</p>
+        <p>But, when you start using your internet, everything goes together and inefficient, so we have PORTS! basically like specific doors for apps and services, like a port to 22 (SSH), 80 (HTTP), 443 (HTTPS) or 25565 for a minecraft java server!</p>
+        <p>If you want to see open ports in your network, you can use nmap too!</p>
+    </section>
+
+    <section id="Domains">
+        <h2>Domains and DNS</h2>
+        <p>But when you try to connect to a device, you forget the ip address or they restart their router and now you cannot connect, so we made DNS and domains which are basically names for IPs! for example, google, but we want to categorize which type of web is each ip, and we use a domain extension, for example .edu for education, .gov for the govermment, or countries like .mx for Mexico</p>
+        <p>Domains are the names and DNS is the server where you get all the domains and where each one goes.</p>
+    </section>
     
-        <h2>Domains DNS</h2>
-        <p>But when you try to connect to a device, you forget the ip address or they restart their router and now you cannot connect, so we made DNS or domains which are basically names for IPs! for example, google, but we want to categorize which type of web is each ip, and we use a domain extension, for example .edu for education, .gov for the goverment, or countries like .mx for Mexico</p>
-    
+    <section id="Packets">
         <h2>Network packet</h2>
-        <p>Now you are all set, you can connect to another computer like a camera or a server, but... When you try to send a message, nothing is sended, why? Well, lets say that you have a pipeline, and you throw a rock inside of it, well, nothing is going to be sended because is too much, so you destroy the rock in small pieces, and you send everyhting, well packages are almost the same (well, figuratively) instead of sending a 206 gb file, you divide it into small pieces</p>
+        <p>Now you are all set, you can connect to another computer like a camera or a server, but... When you try to send a message, nothing is sent, why? Well, let's say that you have a pipeline, and you throw a rock inside of it, well, nothing is going to be sended because is too much, so you destroy the rock in small pieces, and you send everything, well packets are almost the same (well, figuratively) instead of sending a 206 gb file, you divide it into small pieces</p>
+        <p>And if you want to see packets that go outside of your computer, you can use an amazing open source program called wireshark!</p>
+        <a href="https://www.wireshark.org/">Direct link to the wireshark page</a>
+    </section>
     
+    <section id="TCP/UDP">
         <h2>TCP and UDP</h2>
         <p>Now, maybe you want a fast connection or a reliable connection, we have, TCP and UDP, TCP constructs the packets in ordered groups, UDP can lose data but is good if you care about latency</p>
 
         <p>This (TCP/IP and UDP/IP) are the main rules of the networking, with TCP we can send files for example and UDP we can make calls efficiently</p>
     </section>
 
+    <section id="VPN">
+        <h2>VPNs and Proxies</h2>
+        <p>But now you saw that sometimes with your ip, they can know the city that you are... A VPN (Virtual Private Network) and proxies are middleman tools that route your internet traffic through another server to hide your real IP address and approximate location.</p>
+
+        <p>The main difference is that VPNs hide your data with encryption while proxies does not.</p>
+    
+        <a href="https://protonvpn.com/">ProtonVPN is a good VPN with the Switzerland laws</a>
+
+        <p>But they cannot do anything with your IP if they are not the police, as I said, the public IPs are temporal and give an approximate location (your city and sometimes it can be wrong) however, your ISP knows you, your home address, phone number and all the information you gave and also they can see whatever you do in the internet, for example go to youtube.com, so our data goes encrypted, for example, in the browser we use http as a port for websites and now https, which is http but with encryptation</p>
+    </section>
+
+    <section id="TOR">
+        <h2>TOR</h2>
+        <p>However, you didnt change the problem, now, you just changed the people that see what you are doing, so started around 2001–2002 by Roger Dingledine, Nick Mathewson, and Paul Syverson, The Onion Router was a project made by the U.S. Naval Research Laboratory (Yes, the U.S. army again)</p>
+        
+        <p>And tor is what the people calls "The deep web" basically they use 3 nodes (3 computers or servers that work like triple-middleman), and as a onion, it goes decrypting in each node so nobody in the world knows what you are doing, even them.</p>
+
+        <ol>
+            <li>You go to the entrance node (guard (entry) nodes) with your data entirely encrypted and they know your IP and give the data to the next node</li>
+            <li>You go to the middle node (middle relays) with your data encrypted and they dont know your IP and they decrypt half of the data and send it to the last node</li>
+            <li>You go to the ending node (exit nodes) with your data half decrypted and they dont know your ip address, they completely decrypt your data and finish sending the data to the receiver</li>
+        </ol>
+
+        <a href="https://www.torproject.org/">The tor browser (you need a browser with compatibility to run tor, brave also supports but I would not recommend it because you cant see the nodes)</a>
+    </section>
+
+    <section id="End">
+        <p>Internet is one of the most important concepts in computer science and its too large to summarize everything in 1 page but now you have a good base!</p>
+
+        <p>If you did not understand something, you can always search in other places like wikipedia, never stop to learn!</p>
+    </section>
 </body>
 </html>
